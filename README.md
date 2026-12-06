@@ -6,7 +6,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=csraheem05"><img src="https://www.gitskins.com/api/section/hero?username=csraheem05&theme=satan&v=2&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207465875%3Fu%3D6eed7dbd22a220f504df9f7e360793ed4d8b3514%26v%3D4" alt="csraheem05 hero visual" /></a>
 </p>
 
-<p><b>Frontend or full-stack engineer</b></p>
+<p><b>Full-stack engineer</b></p>
 
 </div>
 
